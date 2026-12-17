@@ -6,7 +6,7 @@ An evidence-aware research archive covering A-share quality-growth screening, he
 
 ## 从哪里开始 Start here
 
-- **最新三公司比较：**先读 [FRD-008 生益科技、药明康德与百济神州](healthcare-ai-research/05-wuxi-beone-vs-shengyi.zh-CN.md)，重点比较 AI 需求如何进入收入、当前扣非 TTM 估值，以及 2028 年验证条件。
+- **最新三公司比较：**先读 [FRD-008 生益科技、药明康德与百济神州](healthcare-ai-research/05-wuxi-beone-vs-shengyi.zh-CN.md)，重点比较 AI 需求如何进入收入、当前扣非 TTM 估值，以及 2028 年验证条件。 第 10 节已补充单选生益、双选生益＋药明的结论、理由与重评条件；沿用 2026-12-16 A 股价格和 18–24 个月目标。
 - **医药与 AI 展望：**先读 [FRD-007 四家公司到 2028 年的比较](healthcare-ai-research/04-four-company-ai-outlook-2028.zh-CN.md)，再看药明与凯莱英、全球同业及 AI 专题。
 - **原始演示附件：**[29 页 PPT](healthcare-ai-research/assets/WuXi_AppTec_Stock_Competitors_AI_2026-12-17_ZH.pptx)、[PDF](healthcare-ai-research/assets/WuXi_AppTec_Stock_Competitors_AI_2026-12-17_ZH.pdf)、[版本与口径说明](healthcare-ai-research/assets/ARCHIVE_NOTES.zh-CN.md)。
 
