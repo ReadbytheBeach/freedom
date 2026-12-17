@@ -5,33 +5,120 @@
   "updated_on": "2026-12-17",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
-    {"id": "company_comparison", "title_zh": "公司比较与商业模式", "title_en": "Company Comparison and Business Models"},
-    {"id": "market_screening", "title_zh": "全市场筛选与候选池", "title_en": "Market Screening and Candidate Pools"},
-    {"id": "research_priority", "title_zh": "研究优先级与反证风险", "title_en": "Research Priorities and Counter-Risks"}
+    {
+      "id": "company_comparison",
+      "title_zh": "公司比较与商业模式",
+      "title_en": "Company Comparison and Business Models"
+    },
+    {
+      "id": "market_screening",
+      "title_zh": "全市场筛选与候选池",
+      "title_en": "Market Screening and Candidate Pools"
+    },
+    {
+      "id": "research_priority",
+      "title_zh": "研究优先级与反证风险",
+      "title_en": "Research Priorities and Counter-Risks"
+    },
+    {
+      "id": "healthcare_ai",
+      "title_zh": "医药企业、医疗AI与长期竞争力",
+      "title_en": "Healthcare Companies, Medical AI, and Long-Term Competitiveness"
+    },
+    {
+      "id": "ai_cross_industry",
+      "title_zh": "AI跨行业比较",
+      "title_en": "Cross-Industry AI Comparisons"
+    }
   ],
   "kinds": {
-    "research_report": {"title_zh": "公司研究", "title_en": "Company research"},
-    "screening_report": {"title_zh": "量化筛选", "title_en": "Quantitative screen"},
-    "comparison_report": {"title_zh": "比较研究", "title_en": "Comparative research"}
+    "research_report": {
+      "title_zh": "公司研究",
+      "title_en": "Company research"
+    },
+    "screening_report": {
+      "title_zh": "量化筛选",
+      "title_en": "Quantitative screen"
+    },
+    "comparison_report": {
+      "title_zh": "比较研究",
+      "title_en": "Comparative research"
+    }
   },
   "evidence_tags": {
-    "FACT": {"title_zh": "来源事实", "description_zh": "可核查的财报、公告、行情或公司业务事实，不表示未来业绩有保证。"},
-    "AUTHOR_REPORT": {"title_zh": "外部报告", "description_zh": "公司指引、分析师一致预期或外部机构报告，保留归属和日期。"},
-    "LOCAL_RESULT": {"title_zh": "本地计算", "description_zh": "本次会话完成的筛选、指标计算和统一口径复核，保留实际范围。"},
-    "DISCUSSION": {"title_zh": "分析推断", "description_zh": "对商业模式、估值、排名和风险的解释与推断。"},
-    "PROPOSAL": {"title_zh": "跟踪建议", "description_zh": "后续复核、跟踪或情景验证建议，不表示已经完成。"},
-    "USER_CONTEXT": {"title_zh": "用户前提", "description_zh": "用户提出的研究目标或格式要求。"}
+    "FACT": {
+      "title_zh": "来源事实",
+      "description_zh": "可核查的财报、公告、行情或公司业务事实，不表示未来业绩有保证。"
+    },
+    "AUTHOR_REPORT": {
+      "title_zh": "外部报告",
+      "description_zh": "公司指引、分析师一致预期或外部机构报告，保留归属和日期。"
+    },
+    "LOCAL_RESULT": {
+      "title_zh": "本地计算",
+      "description_zh": "本次会话完成的筛选、指标计算和统一口径复核，保留实际范围。"
+    },
+    "DISCUSSION": {
+      "title_zh": "分析推断",
+      "description_zh": "对商业模式、估值、排名和风险的解释与推断。"
+    },
+    "PROPOSAL": {
+      "title_zh": "跟踪建议",
+      "description_zh": "后续复核、跟踪或情景验证建议，不表示已经完成。"
+    },
+    "USER_CONTEXT": {
+      "title_zh": "用户前提",
+      "description_zh": "用户提出的研究目标或格式要求。"
+    }
   },
   "reading_routes": [
     {
+      "title_zh": "先看生益、药明与百济的AI投资比较",
+      "title_en": "Start with Shengyi, WuXi AppTec, and BeOne across AI investment themes",
+      "document_ids": [
+        "FRD-008",
+        "FRD-007",
+        "FRD-004",
+        "FRD-003"
+      ]
+    },
+    {
+      "title_zh": "先看四家医药公司与未来两年",
+      "title_en": "Start with four healthcare companies and the next two years",
+      "document_ids": [
+        "FRD-007",
+        "FRD-005",
+        "FRD-004",
+        "FRD-006"
+      ]
+    },
+    {
       "title_zh": "从两种优点到完整筛选",
       "title_en": "From two sources of quality to a complete screen",
-      "document_ids": ["FRD-001", "FRD-002", "FRD-003"]
+      "document_ids": [
+        "FRD-001",
+        "FRD-002",
+        "FRD-003"
+      ]
     },
     {
       "title_zh": "直接查看前十名与反证风险",
       "title_en": "Go directly to the top ten and counter-risks",
-      "document_ids": ["FRD-003", "FRD-002", "FRD-001"]
+      "document_ids": [
+        "FRD-003",
+        "FRD-002",
+        "FRD-001"
+      ]
+    },
+    {
+      "title_zh": "从药明研究到全球医疗AI",
+      "title_en": "From WuXi AppTec to global medical AI",
+      "document_ids": [
+        "FRD-004",
+        "FRD-006",
+        "FRD-005",
+        "FRD-007"
+      ]
     }
   ],
   "documents": [
@@ -45,16 +132,42 @@
       "language": "zh-CN",
       "evidence_as_of": "2026-12-17",
       "indexed_on": "2026-12-17",
-      "topics_zh": ["药明康德", "瑞芯微", "CRDMO", "端侧AI", "现金流", "估值"],
-      "topics_en": ["WuXi AppTec", "Rockchip", "CRDMO", "edge AI", "cash flow", "valuation"],
+      "topics_zh": [
+        "药明康德",
+        "瑞芯微",
+        "CRDMO",
+        "端侧AI",
+        "现金流",
+        "估值"
+      ],
+      "topics_en": [
+        "WuXi AppTec",
+        "Rockchip",
+        "CRDMO",
+        "edge AI",
+        "cash flow",
+        "valuation"
+      ],
       "question_zh": "药明康德与瑞芯微分别提供哪些值得结合的投资优点，各自又承担什么风险？",
       "reading_summary": [
-        {"tag": "FACT", "text_zh": "药明康德在利润体量、现金转化和2027年预期估值上占优；瑞芯微在端侧AI、机器人和AIoT产品周期上提供更高产业弹性。"},
-        {"tag": "DISCUSSION", "text_zh": "药明康德的核心争议是政策尾部风险与2027年订单兑现，瑞芯微的核心争议是高增长能否撑住高估值，两者不能只按收入增速或PE直接排名。"},
-        {"tag": "PROPOSAL", "text_zh": "后续筛选把产业空间、业绩兑现、现金质量和估值容错放在同一框架中，同时保留对政策和预测下修的检查。"}
+        {
+          "tag": "FACT",
+          "text_zh": "药明康德在利润体量、现金转化和2027年预期估值上占优；瑞芯微在端侧AI、机器人和AIoT产品周期上提供更高产业弹性。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "药明康德的核心争议是政策尾部风险与2027年订单兑现，瑞芯微的核心争议是高增长能否撑住高估值，两者不能只按收入增速或PE直接排名。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "后续筛选把产业空间、业绩兑现、现金质量和估值容错放在同一框架中，同时保留对政策和预测下修的检查。"
+        }
       ],
       "scope_zh": "以2026年三季报、2026-12-16收盘价和2026-12-17一致预期为主；美国政策情景保留当时证据边界，归档不表示相关动态事实已在更晚日期重新验证。",
-      "related_ids": ["FRD-002", "FRD-003"]
+      "related_ids": [
+        "FRD-002",
+        "FRD-003"
+      ]
     },
     {
       "document_id": "FRD-002",
@@ -66,16 +179,42 @@
       "language": "zh-CN",
       "evidence_as_of": "2026-12-17",
       "indexed_on": "2026-12-17",
-      "topics_zh": ["全A筛选", "质量成长", "现金含量", "2027E PE", "六只代表", "111只初筛"],
-      "topics_en": ["all-A-share screen", "quality growth", "cash conversion", "2027E PE", "six representatives", "111 strict matches"],
+      "topics_zh": [
+        "全A筛选",
+        "质量成长",
+        "现金含量",
+        "2027E PE",
+        "六只代表",
+        "111只初筛"
+      ],
+      "topics_en": [
+        "all-A-share screen",
+        "quality growth",
+        "cash conversion",
+        "2027E PE",
+        "six representatives",
+        "111 strict matches"
+      ],
       "question_zh": "兼具药明康德与瑞芯微优点的A股只有六只吗，怎样得到可复核的全市场初筛全集？",
       "reading_summary": [
-        {"tag": "LOCAL_RESULT", "text_zh": "从5,859条2026Q3全A业绩记录出发，2,373家公司具备完整预测并匹配行情，按统一硬指标得到111只严格初筛公司。"},
-        {"tag": "DISCUSSION", "text_zh": "原PPT六只是跨赛道代表组合，不是同一硬指标全集；宁德时代和惠泰医疗通过硬筛，其余四只保留为观察项。"},
-        {"tag": "PROPOSAL", "text_zh": "111只仍需逐家复核周期高点、低基数、一次性收益和预测可靠性，不能把量化初筛直接改写为买入名单。"}
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "从5,859条2026Q3全A业绩记录出发，2,373家公司具备完整预测并匹配行情，按统一硬指标得到111只严格初筛公司。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "原PPT六只是跨赛道代表组合，不是同一硬指标全集；宁德时代和惠泰医疗通过硬筛，其余四只保留为观察项。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "111只仍需逐家复核周期高点、低基数、一次性收益和预测可靠性，不能把量化初筛直接改写为买入名单。"
+        }
       ],
       "scope_zh": "全市场初筛使用东方财富业绩与盈利预测、腾讯行情和每股现金含量近似口径；代表性公司及前十名另用iFinD复核，两个现金含量口径可能因股本口径略有差异。",
-      "related_ids": ["FRD-001", "FRD-003"]
+      "related_ids": [
+        "FRD-001",
+        "FRD-003"
+      ]
     },
     {
       "document_id": "FRD-003",
@@ -87,16 +226,277 @@
       "language": "zh-CN",
       "evidence_as_of": "2026-12-17",
       "indexed_on": "2026-12-17",
-      "topics_zh": ["前十名", "研究优先级", "增长持续性", "现金质量", "估值容错", "反证风险"],
-      "topics_en": ["top ten", "research priority", "growth durability", "cash quality", "valuation margin", "counter-risks"],
+      "topics_zh": [
+        "前十名",
+        "研究优先级",
+        "增长持续性",
+        "现金质量",
+        "估值容错",
+        "反证风险"
+      ],
+      "topics_en": [
+        "top ten",
+        "research priority",
+        "growth durability",
+        "cash quality",
+        "valuation margin",
+        "counter-risks"
+      ],
       "question_zh": "从111只严格初筛公司中，哪十只最值得优先深入研究，理由和最重要的反证风险是什么？",
       "reading_summary": [
-        {"tag": "LOCAL_RESULT", "text_zh": "综合成长、现金与ROE、估值和预测覆盖，并对低基数、周期及极端预测降权后，选出的前十为德业、宁德、生益、药明、春风、三环、新宙邦、睿创、涛涛和广合。"},
-        {"tag": "DISCUSSION", "text_zh": "德业、宁德和生益构成优先深研组合；广合和涛涛虽然数据突出，但更高预测与小市值风险使其归入进攻型观察。"},
-        {"tag": "PROPOSAL", "text_zh": "前十名应按各自反证指标继续验证；蓝特光学和惠泰医疗作为第一替补，分别承担较小利润基数与较高估值约束。"}
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "综合成长、现金与ROE、估值和预测覆盖，并对低基数、周期及极端预测降权后，选出的前十为德业、宁德、生益、药明、春风、三环、新宙邦、睿创、涛涛和广合。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "德业、宁德和生益构成优先深研组合；广合和涛涛虽然数据突出，但更高预测与小市值风险使其归入进攻型观察。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "前十名应按各自反证指标继续验证；蓝特光学和惠泰医疗作为第一替补，分别承担较小利润基数与较高估值约束。"
+        }
       ],
       "scope_zh": "前十名是跨行业研究优先级而非预期收益排名；财务与主营资料由iFinD逐项复核，PE按2026-12-16收盘价和总股本测算，仍受预测调整与价格波动影响。",
-      "related_ids": ["FRD-001", "FRD-002"]
+      "related_ids": [
+        "FRD-001",
+        "FRD-002"
+      ]
+    },
+    {
+      "document_id": "FRD-004",
+      "path": "healthcare-ai-research/01-wuxi-stock-and-global-peers.zh-CN.md",
+      "title_zh": "药明康德：股票分析、全球竞争格局与估值情景",
+      "title_en": "WuXi AppTec: Stock Analysis, Global Peers, and Valuation Scenarios",
+      "kind": "research_report",
+      "category": "healthcare_ai",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-17",
+      "indexed_on": "2026-12-17",
+      "topics_zh": [
+        "药明康德",
+        "CRDMO",
+        "全球竞品",
+        "现金流",
+        "估值情景"
+      ],
+      "topics_en": [
+        "WuXi AppTec",
+        "CRDMO",
+        "global peers",
+        "cash flow",
+        "valuation scenarios"
+      ],
+      "question_zh": "药明康德的增长、现金流、竞争地位及估值应如何理解？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "药明2026年前三季度收入455.37亿元、扣非归母净利164.77亿元，商业化项目和TIDES是主要经营观察点。"
+        },
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "保留原报告财务序列、A/H股价、扣非TTM估值、2027假设情景和全球分环节竞品，并说明不同自由现金流口径。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "业务增长与现金流支持继续研究，政策与客户行为构成重要约束；原2027情景不是公司指引或2028目标价。"
+        }
+      ],
+      "scope_zh": "原29页报告的完整主题归档；价格日2026-12-16，财务及政策证据截至2026-12-17。原PPT/PDF保留不变，新增诉讼结束说明和后续四公司比较入口。",
+      "related_ids": [
+        "FRD-001",
+        "FRD-005",
+        "FRD-006",
+        "FRD-007",
+        "FRD-008"
+      ]
+    },
+    {
+      "document_id": "FRD-005",
+      "path": "healthcare-ai-research/02-wuxi-vs-asymchem.zh-CN.md",
+      "title_zh": "药明康德与凯莱英：经营质量、工艺AI与投资价格",
+      "title_en": "WuXi AppTec versus Asymchem: Operating Quality, Process AI, and Investment Price",
+      "kind": "comparison_report",
+      "category": "healthcare_ai",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-17",
+      "indexed_on": "2026-12-17",
+      "topics_zh": [
+        "药明康德",
+        "凯莱英",
+        "CDMO",
+        "工艺AI",
+        "A/H估值"
+      ],
+      "topics_en": [
+        "WuXi AppTec",
+        "Asymchem",
+        "CDMO",
+        "process AI",
+        "A/H valuation"
+      ],
+      "question_zh": "药明康德与凯莱英的规模、订单、AI价值和股票价格有何差异？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "同口径前三季度药明扣非利润约为凯莱英22.6倍；现金流减购建长期资产现金分别约121.11亿元与负8.03亿元。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "药明经营规模与现金兑现更强，凯莱英工艺AI与新业务爬坡可能带来利润修复，但要验证利用率、毛利率和回款。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "后续以订单转收入、商业化项目、工艺效率是否留在利润中和政策变化检验判断，并区分A股与H股买入价格。"
+        }
+      ],
+      "scope_zh": "统一使用2026年前三季度CAS财务和2026-12-16价格；FTE/FFS经济机制是分析推断，不将AI应用、产能计划或新签订单直接当作利润。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-007"
+      ]
+    },
+    {
+      "document_id": "FRD-006",
+      "path": "healthcare-ai-research/03-medical-ai-and-china-leaders.zh-CN.md",
+      "title_zh": "医疗AI全球格局与中国医药公司的分赛道判断",
+      "title_en": "Global Medical AI and Segment-Based Assessment of Chinese Healthcare Leaders",
+      "kind": "research_report",
+      "category": "healthcare_ai",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-17",
+      "indexed_on": "2026-12-17",
+      "topics_zh": [
+        "AI制药",
+        "临床验证",
+        "自动化实验",
+        "医疗数据",
+        "中国医药"
+      ],
+      "topics_en": [
+        "AI drug discovery",
+        "clinical validation",
+        "automated experiments",
+        "medical data",
+        "Chinese healthcare"
+      ],
+      "question_zh": "哪些医疗公司已将AI用于核心业务，如何界定中国医药公司的最佳候选？",
+      "reading_summary": [
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "英矽、晶泰、Recursion、Schrödinger、Roche、Lilly、Sanofi和Tempus分别提供临床、平台、部署或商业化方面的公开证据。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "没有统一的AI最强榜单；临床里程碑、自动化交付、软件收入、数据业务和传统药企应用需要按维度比较。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "中国综合制药、全球创新药、医疗器械和研发制造服务分别评价；恒瑞、百济、迈瑞、药明与凯莱英承担不同角色。"
+        }
+      ],
+      "scope_zh": "保留原报告全球医疗AI案例和商业模式边界；中国最好公司的判断属于分赛道研究意见，不是全市场定量评选或未来股价排名。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-007"
+      ]
+    },
+    {
+      "document_id": "FRD-007",
+      "path": "healthcare-ai-research/04-four-company-ai-outlook-2028.zh-CN.md",
+      "title_zh": "恒瑞、百济、药明与凯莱英：AI与2028年竞争力展望",
+      "title_en": "Hengrui, BeOne, WuXi AppTec, and Asymchem: AI and Competitiveness through 2028",
+      "kind": "comparison_report",
+      "category": "healthcare_ai",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-17",
+      "indexed_on": "2026-12-17",
+      "topics_zh": [
+        "恒瑞医药",
+        "百济神州",
+        "药明康德",
+        "凯莱英",
+        "AI落地",
+        "2028展望"
+      ],
+      "topics_en": [
+        "Hengrui",
+        "BeOne Medicines",
+        "WuXi AppTec",
+        "Asymchem",
+        "AI deployment",
+        "2028 outlook"
+      ],
+      "question_zh": "从2026年12月出发，结合AI，四家公司在未来18–24个月谁更可能变强？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "统一CAS财务、现金流与扣非TTM估值后，药明当前盈利和现金规模领先；百济盈利扩张明显但估值较高。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "基准情景看药明保持绝对利润与现金领先、百济增强全球创新药竞争力；恒瑞看产品销售，凯莱英看利润和现金兑现。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "以2028年中及年底的产品、注册、订单、毛利率和现金流指标验证判断；AI内部流程案例不直接代表临床成功率或集团利润。"
+        }
+      ],
+      "scope_zh": "未来期为2028年6–12月，财务截至2026Q3、价格日2026-12-16。明确区分公司计划、实际批准、内部AI与自动化案例及研究情景，不提供确定回报或伪精确概率。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-005",
+        "FRD-006",
+        "FRD-008"
+      ]
+    },
+    {
+      "document_id": "FRD-008",
+      "path": "healthcare-ai-research/05-wuxi-beone-vs-shengyi.zh-CN.md",
+      "title_zh": "药明康德、百济神州与生益科技：AI收益、估值与2028年展望",
+      "title_en": "WuXi AppTec, BeOne, and Shengyi Technology: AI Economics, Valuation, and Outlook through 2028",
+      "kind": "comparison_report",
+      "category": "ai_cross_industry",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-17",
+      "indexed_on": "2026-12-17",
+      "topics_zh": [
+        "生益科技",
+        "药明康德",
+        "百济神州",
+        "AI材料",
+        "扣非TTM估值",
+        "2028展望"
+      ],
+      "topics_en": [
+        "Shengyi Technology",
+        "WuXi AppTec",
+        "BeOne Medicines",
+        "AI materials",
+        "recurring TTM valuation",
+        "2028 outlook"
+      ],
+      "question_zh": "把生益科技加入药明和百济的比较，谁的AI收益更直接、未来两年的投资吸引力如何；只选一只或两只会选谁？",
+      "reading_summary": [
+        {
+          "tag": "AUTHOR_REPORT",
+          "text_zh": "生益已有GPU／AI相关产品批供，最新公司计划为松山湖项目2027年下半年起分阶段投产；尚未披露可单独审计的AI收入或利润占比。"
+        },
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "按12月16日价格，生益、药明、百济A股扣非TTM PE约21.9、22.6、71.5倍；集团现金与归母权益边界、TTM与2027E口径分开。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "在这三家公司中，按当前A股价格和18–24个月目标，单选生益科技，双选生益科技＋药明康德；百济暂列第三是估值取舍，结论取决于需求、现金、政策与相对价格。"
+        }
+      ],
+      "scope_zh": "财务采用2026年前三季度CAS，估值采用2026-12-16收盘及最新核实股份分母，预测期至2028年6–12月。保留生益少数股东及周期利润风险，不将旧2027E PE12.6倍混作当前TTM估值。 单选／双选结论为条件性研究选择，追加归档不代表刷新行情、全市场排名或设定仓位。",
+      "related_ids": [
+        "FRD-003",
+        "FRD-004",
+        "FRD-007"
+      ]
     }
   ]
 }

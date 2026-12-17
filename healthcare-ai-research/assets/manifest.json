@@ -1,0 +1,21 @@
+{
+  "description": "Original user-requested research deliverables, preserved byte-for-byte. Later analysis is in the Markdown documents.",
+  "files": [
+    {
+      "filename": "WuXi_AppTec_Stock_Competitors_AI_2026-12-17_ZH.pptx",
+      "size_bytes": 175788,
+      "sha256": "8ccc8c37535a8cb9cd98109dbf0d20720c9a11a25f5fa9c87a7ebce23dce8567",
+      "version": "original-29-slide-report",
+      "evidence_as_of": "2026-12-17",
+      "modified_for_archive": false
+    },
+    {
+      "filename": "WuXi_AppTec_Stock_Competitors_AI_2026-12-17_ZH.pdf",
+      "size_bytes": 1265133,
+      "sha256": "b956b4daae7d46594fbe649b55258b6880e911ec6b7752a72daeaa01633df5ac",
+      "version": "original-29-slide-report",
+      "evidence_as_of": "2026-12-17",
+      "modified_for_archive": false
+    }
+  ]
+}
