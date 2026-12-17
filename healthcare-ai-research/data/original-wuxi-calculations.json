@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "as_of": "2026-12-17",
+    "timezone": "Asia/Singapore",
+    "status": "intermediate source-derived calculations and explicitly hypothetical scenarios",
+    "financial_unit": "RMB 100 million (亿元)",
+    "annual_and_9m_periods_not_directly_comparable": true,
+    "cas_recurring_profit_definition": "归属于上市公司股东的扣除非经常性损益的净利润",
+    "valuation_eps_definition": "TTM profit divided by current total issued shares, not reported weighted-average or diluted EPS",
+    "share_basis": "3,034,904,066 total issued shares, includes H treasury shares",
+    "source_annual": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025212.PDF",
+    "source_q3_cas": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624435.PDF",
+    "source_q3_ifrs": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1026/2026102600416.pdf"
+  },
+  "financials_100m_cny": {
+    "2023FY": {
+      "revenue": 403.4080687704,
+      "cas_profit": 96.0674913507,
+      "cas_recurring_profit": 97.4758780459,
+      "cas_ocf": 133.8691177877
+    },
+    "2024FY": {
+      "revenue": 392.4143135988,
+      "cas_profit": 94.5030842778,
+      "cas_recurring_profit": 99.8810278524,
+      "cas_ocf": 124.0651483459
+    },
+    "2025FY": {
+      "revenue": 454.5616577418,
+      "cas_profit": 191.5058240069,
+      "cas_recurring_profit": 132.4055695442,
+      "cas_ocf": 172.03161622
+    },
+    "9M2025": {
+      "revenue": 328.5671650886,
+      "cas_profit": 120.7551295692,
+      "cas_recurring_profit": 95.2241314523,
+      "cas_ocf": 114.1283466747
+    },
+    "9M2026": {
+      "revenue": 455.3743083454,
+      "cas_profit": 193.9830429686,
+      "cas_recurring_profit": 164.7671344303,
+      "cas_ocf": 171.9315572329
+    }
+  },
+  "growth_9m2026_vs_9m2025_pct": {
+    "revenue": 38.59397917092712,
+    "cas_profit": 60.641658586798144,
+    "cas_recurring_profit": 73.03086089352857,
+    "cas_ocf": 50.6475492218918
+  },
+  "segments_9m2026_100m_cny": {
+    "chemistry": 393.617,
+    "testing": 39.109,
+    "biology": 21.878,
+    "others": 0.77,
+    "continuing_total": 455.374,
+    "discontinued": 0.0,
+    "group_total": 455.374,
+    "chemistry_subsets_not_additive_to_chemistry": {
+      "small_molecule_development_manufacturing": 235.8,
+      "tides": 115.2
+    },
+    "chemistry_share_of_group_pct": 86.43818048461264,
+    "tides_share_of_group_pct": 25.297887011555336,
+    "rounding_note": "Segment figures rounded in company report; group total from CAS statement is 455.3743083454亿元"
+  },
+  "valuation": {
+    "a_close_cny": 150.5,
+    "a_close_date": "2026-12-16",
+    "h_close_hkd": 189.7,
+    "h_close_date": "2026-12-16",
+    "fx_cny_per_hkd": 0.85603,
+    "fx_source_note": "Provided and verified by root agent; not independently retrieved in this calculation step",
+    "h_price_converted_cny": 162.388891,
+    "total_issued_shares": 3034904066,
+    "a_price_times_total_issued_shares_yuan": 456753061933.0,
+    "ttm_period": "2025Q4 + 2026Q1-Q3",
+    "ttm": {
+      "reported": {
+        "profit_yuan": 26473373740.63,
+        "profit_100m_cny": 264.7337374063,
+        "eps_cny": 8.722968886302187,
+        "pe": 17.253300104776535
+      },
+      "recurring": {
+        "profit_yuan": 20194857252.22,
+        "profit_100m_cny": 201.9485725222,
+        "eps_cny": 6.654199544052409,
+        "pe": 22.617295890159838
+      },
+      "adjusted_non_ifrs": {
+        "profit_yuan": 22798900000.0,
+        "profit_100m_cny": 227.989,
+        "eps_cny": 7.512230866015123,
+        "pe": 20.033995584567677
+      }
+    },
+    "a_premium_vs_h_converted_pct": -7.321246500784342,
+    "h_premium_vs_a_pct": 7.8995953488372095,
+    "portal_dynamic_pe_using_9m_cas_annualized": 17.65952277102906
+  },
+  "hypothetical_2027_scenarios": [
+    {
+      "name": "Bear",
+      "type": "hypothetical analyst assumption; not company guidance or consensus",
+      "year": 2027,
+      "revenue_bn_cny": 58.0,
+      "cas_recurring_net_margin": 0.28,
+      "cas_recurring_profit_bn_cny": 16.24,
+      "shares_bn": 3.05,
+      "eps_cny": 5.324590163934427,
+      "pe_multiple": 14.0,
+      "implied_price_cny": 74.54426229508196,
+      "upside_vs_a_close_pct": -50.468928707586734
+    },
+    {
+      "name": "Base",
+      "type": "hypothetical analyst assumption; not company guidance or consensus",
+      "year": 2027,
+      "revenue_bn_cny": 72.0,
+      "cas_recurring_net_margin": 0.34,
+      "cas_recurring_profit_bn_cny": 24.48,
+      "shares_bn": 3.05,
+      "eps_cny": 8.026229508196721,
+      "pe_multiple": 20.0,
+      "implied_price_cny": 160.52459016393442,
+      "upside_vs_a_close_pct": 6.660857251783672
+    },
+    {
+      "name": "Bull",
+      "type": "hypothetical analyst assumption; not company guidance or consensus",
+      "year": 2027,
+      "revenue_bn_cny": 83.0,
+      "cas_recurring_net_margin": 0.37,
+      "cas_recurring_profit_bn_cny": 30.71,
+      "shares_bn": 3.05,
+      "eps_cny": 10.068852459016393,
+      "pe_multiple": 25.0,
+      "implied_price_cny": 251.72131147540983,
+      "upside_vs_a_close_pct": 67.25668536572083
+    }
+  ],
+  "eps_pe_matrix": {
+    "type": "hypothetical sensitivity, not forecast",
+    "eps_cny": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pe_multiples": [
+      16,
+      20,
+      24
+    ],
+    "implied_prices_cny": [
+      [
+        96,
+        120,
+        144
+      ],
+      [
+        112,
+        140,
+        168
+      ],
+      [
+        128,
+        160,
+        192
+      ],
+      [
+        144,
+        180,
+        216
+      ],
+      [
+        160,
+        200,
+        240
+      ]
+    ]
+  }
+}

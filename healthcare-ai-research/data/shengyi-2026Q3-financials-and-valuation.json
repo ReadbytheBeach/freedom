@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "company_zh": "生益科技",
+  "company_en": "Shengyi Technology",
+  "ticker": "600183.SH",
+  "distinct_listed_subsidiary": "生益电子 688183.SH",
+  "evidence_as_of": "2026-12-17",
+  "timezone": "Asia/Singapore",
+  "accounting_standard": "CAS",
+  "raw_monetary_unit": "CNY yuan",
+  "decimal_storage_note_zh": "金额和计算值用字符串保存，保留原始精度；正文显示亿元并独立四舍五入。",
+  "raw_financials": {
+    "2026Q1-Q3": {
+      "revenue_cny": "33207534206.33",
+      "attributable_net_profit_cny": "6727389219.18",
+      "cas_recurring_attributable_profit_cny": "6379483116.42",
+      "operating_cash_flow_cny": "6065680636.37",
+      "cash_capex_cny": "2995667461.63",
+      "consolidated_net_profit_cny": "7471919781.91",
+      "minority_net_profit_cny": "744530562.73",
+      "cost_of_revenue_cny": "21464749116.00",
+      "revenue_yoy_pct_reported": "61.10",
+      "attributable_net_profit_yoy_pct_reported": "175.36",
+      "cas_recurring_attributable_profit_yoy_pct_reported": "168.10",
+      "operating_cash_flow_yoy_pct_reported": "90.99",
+      "nonrecurring_attributable_profit_cny": "347906102.76"
+    },
+    "2025FY": {
+      "revenue_cny": "28431138459.44",
+      "attributable_net_profit_cny": "3333954377.92",
+      "cas_recurring_attributable_profit_cny": "3174916620.66",
+      "operating_cash_flow_cny": "5273633309.36",
+      "cash_capex_cny": "2375659280.28"
+    },
+    "2025Q1-Q3": {
+      "revenue_cny": "20613555150.44",
+      "attributable_net_profit_cny": "2443164415.82",
+      "cas_recurring_attributable_profit_cny": "2379481181.62",
+      "operating_cash_flow_cny": "3175998085.60",
+      "cash_capex_cny": "1700842464.46"
+    }
+  },
+  "financial_sources_by_period": {
+    "2026Q1-Q3": [
+      "SY_Q3_2026"
+    ],
+    "2025FY": [
+      "SY_FY_2025",
+      "SY_FY_2025_SUMMARY"
+    ],
+    "2025Q1-Q3": [
+      "SY_Q3_2025",
+      "SY_Q3_2026",
+      "SY_FY_2025_SUMMARY"
+    ]
+  },
+  "ttm": {
+    "period": "2025-10-01/2026-09-30",
+    "formula": "2025FY + 2026Q1-Q3 - 2025Q1-Q3",
+    "calculated_financials_cny": {
+      "revenue_cny": "41025117515.33",
+      "attributable_net_profit_cny": "7618179181.28",
+      "cas_recurring_attributable_profit_cny": "7174918555.46",
+      "operating_cash_flow_cny": "8163315860.13",
+      "cash_capex_cny": "3670484277.45"
+    }
+  },
+  "valuation_inputs": {
+    "close_cny": "64.58",
+    "close_date": "2026-12-16",
+    "shares_used": "2429003670",
+    "shares_as_of_disclosure_date": "2026-11-26",
+    "share_basis_zh": "已发行总股本，包含回购专户4068700股；与药明总发行口径一致，非加权平均或稀释股数。",
+    "repurchase_account_shares": "4068700",
+    "share_source": "SY_SHARE_BUYBACK_20261126",
+    "price_sources": [
+      "SY_PRICE_CFI",
+      "SY_PRICE_EEO"
+    ],
+    "display_core_pe": "约21.9倍",
+    "display_reported_pe": "约20.6倍"
+  },
+  "calculations": {
+    "gross_margin_pct": "35.36180981510996212029359108",
+    "attributable_net_margin_pct": "20.25862317081534211982348525",
+    "cas_recurring_attributable_margin_pct": "19.21095097510716951478955691",
+    "simple_consolidated_fcf_cny": "3070013174.74",
+    "ocf_to_consolidated_net_profit_pct": "81.17968090416875560634534500",
+    "ocf_to_attributable_net_profit_proxy_pct": "90.16396166103415205134332999",
+    "market_cap_total_issued_shares_cny": "156865057008.60",
+    "ttm_attributable_eps_cny": "3.136339098771308155331029203",
+    "ttm_cas_recurring_attributable_eps_cny": "2.953852496838755290970803679",
+    "ttm_attributable_pe": "20.59088573212630399996424485",
+    "ttm_cas_recurring_attributable_pe": "21.86297388549841622734221107",
+    "alternative_core_pe_excluding_buyback_account_shares": "21.82635233447048904182907133",
+    "ttm_simple_consolidated_fcf_cny": "4492831582.68"
+  },
+  "parent_only_2026Q1_Q3": {
+    "revenue_cny": "15860012611.75",
+    "net_profit_cny": "5378220305.99",
+    "operating_cash_flow_cny": "4215607489.70",
+    "cash_capex_cny": "392471981.79",
+    "source": "SY_Q3_2026",
+    "note_zh": "仅上市母公司单体，不包含其他覆铜板子公司，不可当作纯CCL集团分部。"
+  },
+  "listed_subsidiary_2026Q1_Q3": {
+    "company_zh": "生益电子",
+    "ticker": "688183.SH",
+    "revenue_cny": "9547586071.50",
+    "attributable_net_profit_cny": "1911597510.48",
+    "cas_recurring_attributable_profit_cny": "1907840136.72",
+    "operating_cash_flow_cny": "1361913886.09",
+    "cash_capex_cny": "2051604744.08",
+    "simple_consolidated_fcf_cny": "-689690857.99",
+    "capex_relative_to_parent_group_pct_simple_ratio": "68.48573048771183010581211739",
+    "total_issued_shares": "860261067",
+    "parent_direct_holding_shares": "497882175",
+    "parent_26SYKEB_trust_holding_shares": "16259982",
+    "parent_combined_holding_pct_calc": "59.76582885390534592215830221",
+    "holding_as_of": "2026-09-30",
+    "source": "SY_ELECTRONICS_Q3_2026",
+    "note_zh": "子公司财务已纳入生益科技合并报表；不可再次相加。购建现金比值仅为规模提示，不是经过内部交易抵销核对的完整资本开支分部桥。9月末持股比例不能直接乘整个9个月利润或现金流。"
+  },
+  "formulas_zh": {
+    "simple_fcf": "经营活动现金流量净额－购建固定资产、无形资产和其他长期资产支付的现金",
+    "core_pe": "12月16日股价×最新核实已发行总股本÷TTM扣非归母净利润",
+    "gross_margin": "(营业收入－营业成本)÷营业收入",
+    "core_margin": "扣非归母净利润÷营业收入",
+    "ocf_to_group_net_profit": "合并经营现金流÷合并净利润，分母含少数股东损益"
+  },
+  "limitations_zh": [
+    "三季报未经审计；TTM是期间拼接，不是2026全年或未来两年预测。",
+    "经营现金流和购建现金为集团合并口径，归母利润/扣非归母利润只归属于上市公司股东；简单合并FCF不是归母FCFE或可分配现金。",
+    "2026Q1-Q3合并净利润74.7191978191亿元，归母67.2738921918亿元、少数股东7.4453056273亿元，三者已勾稽。旧筛选OCF/归母90.16%算术正确，但分子分母权益范围不同；同集团口径OCF/净利润为81.18%。",
+    "生益电子为控股、单独上市的PCB子公司；生益科技母体及其他子公司经营覆铜板/粘结片。集团业绩不能称为纯CCL业绩，子公司收入利润不应重复加总。",
+    "生益电子购建现金20.5160474408亿元，简单FCF为负6.8969085799亿元；其自身扩产和少数股东权益使集团现金与归母可分配现金存在差别。",
+    "报告称覆铜板原材料价格快速上升、高端需求增长及扩产释放共同作用，利润高增长不能仅归因AI，也不能机械外推至2028。扣非剔除部分投资/公允价值等非经常性项目，仍不是中周期盈利。",
+    "11月26日回购专户4068700股未注销；主估值使用总发行数，排除该账户股份的替代核心PE为约21.83倍，差异不改变约22倍的结论。",
+    "FRD-003旧表2027E PE12.589193为iFinD一致预期口径，本文件21.862974为已实现CAS扣非TTM；两者不能互换。",
+    "股价采用中财12月16日15:00报价并用经观当日收盘报道交叉核查；未采用其他历史站点64.90的异值，未用网站PE代替本次公式。"
+  ],
+  "sources": {
+    "SY_Q3_2026": {
+      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/600183_20261030_LVUS.pdf",
+      "alternative_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644504.PDF",
+      "title": "生益科技2026年第三季度报告",
+      "published": "2026-10-30",
+      "original_unit": "人民币元；股本股",
+      "printed_pages": {
+        "principal_metrics": 1,
+        "nonrecurring_bridge": 2,
+        "growth_explanations": 3,
+        "share_capital_and_cost_of_revenue": 8,
+        "consolidated_profit_and_minority": 9,
+        "consolidated_cash_flow_and_capex": 11,
+        "parent_only_cash_flow": 16,
+        "parent_only_capex": 17
+      }
+    },
+    "SY_FY_2025": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195409.PDF",
+      "title": "生益科技2025年年度报告",
+      "published": "2026-04-25",
+      "original_unit": "人民币元",
+      "printed_pages": {
+        "revenue": 6,
+        "profit_and_ocf": 7,
+        "consolidated_cash_capex": 96
+      }
+    },
+    "SY_FY_2025_SUMMARY": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195362.PDF",
+      "title": "生益科技2025年年度报告摘要",
+      "published": "2026-04-25",
+      "original_unit": "人民币元",
+      "printed_pages": {
+        "annual_metrics": 4,
+        "quarterly_metrics": 5
+      }
+    },
+    "SY_Q3_2025": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-29/1224754863.PDF",
+      "title": "生益科技2025年第三季度报告",
+      "published": "2025-10-29",
+      "original_unit": "人民币元",
+      "printed_pages": {
+        "revenue_and_profit": 1,
+        "ocf": 2
+      },
+      "notes_zh": "9M25购建现金还以2026Q3第11页比较列复核。"
+    },
+    "SY_SHARE_BUYBACK_20261126": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688782.PDF",
+      "title": "生益科技关于股份回购实施结果暨股份变动的公告",
+      "published": "2026-11-26",
+      "original_unit": "股",
+      "printed_pages": {
+        "share_capital_and_buyback_account": 3
+      }
+    },
+    "SY_PRICE_CFI": {
+      "url": "https://data.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=1013",
+      "title": "中财网生益科技行情",
+      "quoted_at": "2026-12-16 15:00:00 Asia/Shanghai",
+      "original_unit": "人民币元/股"
+    },
+    "SY_PRICE_EEO": {
+      "url": "https://www.eeo.com.cn/2026/1216/1128328.shtml",
+      "title": "生益科技召开2026年第三次临时股东大会",
+      "published_at": "2026-12-16 17:57",
+      "original_unit": "人民币元/股",
+      "verification_note_zh": "搜索索引正文明确当日收盘64.58元、涨1.19%；直接打开工具返回错误。主行情证据为已成功打开的中财页面。"
+    },
+    "SY_ELECTRONICS_Q3_2026": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645469.PDF",
+      "title": "生益电子股份有限公司2026年第三季度报告（688183.SH，子公司）",
+      "published": "2026-10-30",
+      "original_unit": "人民币元；持股数量股",
+      "printed_pages": {
+        "principal_metrics": 1,
+        "shareholders": 4,
+        "trust_account_explanation": 5,
+        "issued_shares": 9,
+        "consolidated_ocf_and_capex": 12
+      }
+    }
+  }
+}
