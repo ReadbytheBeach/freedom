@@ -50,3 +50,9 @@ indexed_on: "2026-12-27"
 ## 推荐关系
 
 [1988 年信](https://www.berkshirehathaway.com/letters/1988.html)指向芒格当年 Wesco 信。[2012 年信第 20–21 页](https://www.berkshirehathaway.com/letters/2012ltr.pdf#page=20)同时包含费雪著作评价、书目排序和明确荐读，三者在[关系表](reading.csv)中分别标记。
+
+## 第一章校读 · 机会与资金规模
+
+[1951 年 GEICO 分析](https://www.talkativeman.com/img/Warren_Buffett_-_The_Security_I_Like_Best.pdf)先描述保费调整为什么跟不上成本上升，再解释获客渠道和客户筛选怎样影响承保结果。按保单数量、单张保费与赔付分别整理，才能分清业务扩张与价格变动。新收的[报刊合辑](https://theoraclesclassroom.com/wp-content/uploads/2020/10/Buffett-Old-invesetment-writeups-Commercial-_-Financial-Chronicle.pdf)每页并列多个专栏，引用前须先核对栏题和署名。
+
+[1969 年 5 月 29 日的信](https://www.rbcpa.com/wp-content/uploads/2016/12/1969.05.29.pdf)提供了另一个角度。即使能找到有吸引力的公司，资金规模也可能让这些机会不足以改变整体结果。信中同时谈竞争、个人目标和合伙人的选择。扫描首页的日期为 29 日，文字识别误作 28 日，合编本从第 149 页开始。

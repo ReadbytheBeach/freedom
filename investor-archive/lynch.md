@@ -46,3 +46,9 @@ indexed_on: "2026-12-27"
 [Learn to Earn](https://www.simonandschuster.com/books/Learn-to-Earn/Peter-Lynch/9780684811635)第 1 章提到 Robert Heilbroner 的书，具体指向首章。与 John Rothchild 合著的文字按合著归因。[Beating the Street](https://www.simonandschuster.com/books/Beating-the-Street/Peter-Lynch/9780671891633)第 1 章还推荐投资者学习资源。已另存出版社提供的书页和节选，三部合著均未登记为全本。
 
 [波士顿大学 Goodman 馆藏指南](https://www.bu.edu/library/wp-assets/finding-aids/Goodman-George-JW-1377.pdf#page=69)的 Box 26 是节目撰稿人写林奇和费雪的稿件，另可按 Box 45 第 84 件查 1996 年第 1226 期访谈复制带。尚未核实林奇亲笔稿。
+
+## 第三章校读 · 从商场到资产负债表
+
+[熟悉行业访谈](https://thinkersarchive.com/peter-lynch/buy-what-you-know-interview-2019/)的开场从消费者能发现什么讲起，接着转向公司负债。结尾谈到有些行业会恢复，有些需求已经转移。比较库存时应把永久流失的订单和暂缓采购分开，回看同期同业和替代品的变化。
+
+[2022 年对谈第 1 页](https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/learning-center/110322%20rewards%20exclusive_UnderstandtheChange-Transcript_%20F.pdf#page=1)的主持人将林奇开始管理麦哲伦基金的年份说成 1970 年。[富达经理履历表](https://www.fidelity.com/myfidelity/InsideFidelity/NewsCenter/quickFacts/Magellan.html)列为 1977–1990 年，前后任的交接也与后者衔接。目录采用履历表年份，保留主持人介绍的异文。

@@ -40,11 +40,15 @@ def check(originals=None):
         require(r["status"] == "已保存" and int(r["bytes"]) > 0, key)
         require(re.fullmatch(r"[a-f0-9]{64}", sha) and sha not in hashes, key)
         hashes.add(sha)
-        require(r["format"] in ("pdf","html","jpg"), key)
+        if r["format"] == "md":
+            require(re.fullmatch(r"DY-n[0-9]{3}", key) and not r["pdf_pages"], key)
+        else:
+            require(r["format"] in ("pdf","html","jpg"), key)
         if r["format"] == "pdf":
             require(int(r["pdf_pages"]) >= 1, key)
         if originals:
             p = originals / "documents" / key[:2] / (key+"."+r["format"])
+            require(p.resolve().is_relative_to((originals / "documents").resolve()) and not p.is_symlink(), key)
             require(p.is_file() and p.stat().st_size == int(r["bytes"]), key)
             require(hashlib.sha256(p.read_bytes()).hexdigest() == sha, key)
     if originals:
@@ -54,6 +58,22 @@ def check(originals=None):
                                ("CM-blue",1977,1982), ("CM-",1983,2009)):
         for year in range(start, end+1):
             require(records[prefix+str(year)]["sha256"], (prefix, year))
+    blogs = {k for k, r in records.items() if r["format"] == "md"}
+    require(blogs == {f"DY-n{i:03}" for i in range(1, 598)}, "Blog series missing or unexpected IDs")
+    reviewed = rows("reviewed.csv")
+    checked = {}
+    for row in reviewed:
+        key = row["source_id"]
+        require(key not in checked and row["sha256"] and records[key]["sha256"] == row["sha256"], key)
+        require(row["status"] in {"已读本版全文", "已读博文正文", "已核影像", "局部核对"}, key)
+        require(all(row[field].strip() for field in ("locator", "lesson", "uncertainty")), key)
+        if row["status"] in {"已读博文正文", "已核影像"}:
+            require(records[key]["format"] == ("md" if row["status"] == "已读博文正文" else "jpg"), key)
+        checked[key] = row["status"]
+    for key, record in records.items():
+        default = "未登记通读" if record["sha256"] else "待取件"
+        require(record["reading_status"] == checked.get(key, default), key)
+    print(f"{len(reviewed)} verified records.", dict(Counter(checked.values())))
     reading = rows("reading.csv")
     for r in reading:
         src = records[r["source_id"]]
@@ -82,7 +102,7 @@ def check(originals=None):
         for related in row["related_only"].split():
             require(records[related]["sha256"], (key, related))
     if originals:
-        for name in ("catalog.csv", "sections.csv", "reading.csv", "gaps.csv"):
+        for name in ("catalog.csv", "sections.csv", "reading.csv", "gaps.csv", "reviewed.csv"):
             require((originals / name).read_bytes() == (ARCHIVE / name).read_bytes(), name)
     print(f"{len(sections)} section entries, {len(gaps)} source gaps.")
     for p in ARCHIVE.glob("*.md"):

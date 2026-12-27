@@ -44,3 +44,9 @@ indexed_on: "2026-12-27"
 [DISCUSSION] 收入下降有时源于管理层主动撤出不合算的风险。可以用续保条件、准备金和后续损失验证这一解释。再对照 [2023 年 Daily Journal 转录第 22、62 页](https://worldlypartners.com/wp-content/uploads/2024/01/2023-daily-journal-corp-annual-meeting-transcript-of-charlie-mungers-remarks.pdf#page=22)中关于阿里巴巴的复盘，检查研究者是否把渠道领先误当成可持续的零售利润。
 
 [1999 年下午场](https://buffett.cnbc.com/video/1999/05/03/afternoon-session---1999-berkshire-hathaway-annual-meeting.html)与[2002 年上午场](https://buffett.cnbc.com/video/2002/05/04/morning-session---2002-berkshire-hathaway-annual-meeting.html)的第 24 节可核查本人荐读。[出版社附录](https://stripe.press/poor-charlies-almanack/recommended-reading)属于联合推荐，不能全部归给芒格个人。
+
+## 第二章校读 · 估计利润的人怎样获得报酬
+
+[2002 年会计评论](https://worldlypartners.com/wp-content/uploads/2024/01/2002-optimism-has-no-place-in-accounting.pdf)把几件事放在同一条时间线上。长期合约先签订，当前估值可以产生账面利润，奖金可能随之发放，实际结算却还很远。要判断这种安排是否助长过度乐观，先查谁决定模型假设、谁独立核价，再查以后怎样修订估值。仅凭利润早于现金出现，不能推断舞弊。
+
+[联合书目第 6 条](https://stripe.press/poor-charlies-almanack/recommended-reading)可对照 [Men and Rubber 的 1926 年馆藏记录](https://books.google.com/books?id=NJGEAAAAIAAJ)。书目列出 Harvey S. Firestone 和 Samuel Crowther。此次只核到版本入口，未计作本机全本。
