@@ -2,14 +2,16 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/freedom",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-27",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
+    {"id": "investor_archive", "title_zh": "五位投资人文献档案", "title_en": "Investor archive"},
     {"id": "company_comparison", "title_zh": "公司比较与商业模式", "title_en": "Company Comparison and Business Models"},
     {"id": "market_screening", "title_zh": "全市场筛选与候选池", "title_en": "Market Screening and Candidate Pools"},
     {"id": "research_priority", "title_zh": "研究优先级与反证风险", "title_en": "Research Priorities and Counter-Risks"}
   ],
   "kinds": {
+    "source_guide": {"title_zh": "文献导读", "title_en": "Source guide"},
     "research_report": {"title_zh": "公司研究", "title_en": "Company research"},
     "screening_report": {"title_zh": "量化筛选", "title_en": "Quantitative screen"},
     "comparison_report": {"title_zh": "比较研究", "title_en": "Comparative research"}
@@ -23,6 +25,7 @@
     "USER_CONTEXT": {"title_zh": "用户前提", "description_zh": "用户提出的研究目标或格式要求。"}
   },
   "reading_routes": [
+    {"title_zh": "从原始资料到五位投资人的研究问题", "title_en": "From documents to research questions", "document_ids": ["FRD-004", "FRD-005", "FRD-006", "FRD-007", "FRD-008", "FRD-009"]},
     {
       "title_zh": "从两种优点到完整筛选",
       "title_en": "From two sources of quality to a complete screen",
@@ -97,6 +100,237 @@
       ],
       "scope_zh": "前十名是跨行业研究优先级而非预期收益排名；财务与主营资料由iFinD逐项复核，PE按2026-12-16收盘价和总股本测算，仍受预测调整与价格波动影响。",
       "related_ids": ["FRD-001", "FRD-002"]
+    },
+    {
+      "document_id": "FRD-004",
+      "path": "investor-archive/README.md",
+      "title_zh": "五位投资人文献档案",
+      "title_en": "Investor archive and source register",
+      "kind": "source_guide",
+      "category": "investor_archive",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-27",
+      "indexed_on": "2026-12-27",
+      "topics_zh": [
+        "文献保存",
+        "原始来源",
+        "延伸阅读"
+      ],
+      "topics_en": [
+        "preservation",
+        "primary sources",
+        "further reading"
+      ],
+      "question_zh": "如何分辨原件、不同版本、推荐记录和资料缺口？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "218 条来源登记，204 个独立文件已在本机保存，14 条暂存线索。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "先查原件及版本，再逐条核对手稿归属和荐读出处。"
+        }
+      ],
+      "scope_zh": "仅公布目录、摘要与原创笔记，取件与通读分开计数。",
+      "related_ids": [
+        "FRD-005",
+        "FRD-006",
+        "FRD-007",
+        "FRD-008",
+        "FRD-009"
+      ]
+    },
+    {
+      "document_id": "FRD-005",
+      "path": "investor-archive/buffett.md",
+      "title_zh": "巴菲特的股东信、书信与资本配置",
+      "title_en": "Warren Buffett on capital allocation",
+      "kind": "source_guide",
+      "category": "investor_archive",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-27",
+      "indexed_on": "2026-12-27",
+      "topics_zh": [
+        "巴菲特",
+        "股东信",
+        "资本配置"
+      ],
+      "topics_en": [
+        "Warren Buffett",
+        "shareholder letters",
+        "capital allocation"
+      ],
+      "question_zh": "企业扩张要投入多少额外资本？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "公司公布的 1977 至 2024 年股东信逐年登记，早年文字版另列。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "比较利润增长相近公司的现金需求，追踪新增投入何时兑现。"
+        }
+      ],
+      "scope_zh": "手写照片、签名信与第三方会议转录的证明力不同。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-006",
+        "FRD-008",
+        "FRD-001"
+      ]
+    },
+    {
+      "document_id": "FRD-006",
+      "path": "investor-archive/munger.md",
+      "title_zh": "芒格的草稿、主席信与判断修正",
+      "title_en": "Charlie Munger on revising judgments",
+      "kind": "source_guide",
+      "category": "investor_archive",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-27",
+      "indexed_on": "2026-12-27",
+      "topics_zh": [
+        "芒格",
+        "判断修正",
+        "风险"
+      ],
+      "topics_en": [
+        "Charlie Munger",
+        "belief revision",
+        "risk"
+      ],
+      "question_zh": "哪些证据会让投资者修正判断？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "保存了 1984 年打字草稿影本、Wesco 主席信及不同年度的会议记录。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "把收缩高风险业务的原因与后来发生的损失放在一起核对。"
+        }
+      ],
+      "scope_zh": "打字草稿作者归属待核，笔记不等于原始录音。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-005"
+      ]
+    },
+    {
+      "document_id": "FRD-007",
+      "path": "investor-archive/lynch.md",
+      "title_zh": "彼得·林奇的专栏、访谈与选股线索",
+      "title_en": "Peter Lynch on research leads",
+      "kind": "source_guide",
+      "category": "investor_archive",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-27",
+      "indexed_on": "2026-12-27",
+      "topics_zh": [
+        "彼得·林奇",
+        "产品",
+        "专栏"
+      ],
+      "topics_en": [
+        "Peter Lynch",
+        "products",
+        "columns"
+      ],
+      "question_zh": "日常产品观察如何转化为可核实的公司研究？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "已保存 Worth 专栏汇编及多份访谈资料。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "核实热销产品与上市公司利润之间的真实关系。"
+        }
+      ],
+      "scope_zh": "区分合著、访谈和荐语，专栏仍需逐期对版。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-008",
+        "FRD-002"
+      ]
+    },
+    {
+      "document_id": "FRD-008",
+      "path": "investor-archive/fisher.md",
+      "title_zh": "菲利普·费雪的原著、调研与证据边界",
+      "title_en": "Philip Fisher on field research",
+      "kind": "source_guide",
+      "category": "investor_archive",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-27",
+      "indexed_on": "2026-12-27",
+      "topics_zh": [
+        "菲利普·费雪",
+        "研发",
+        "调研"
+      ],
+      "topics_en": [
+        "Philip Fisher",
+        "R&D",
+        "field research"
+      ],
+      "question_zh": "怎样交叉验证研发优势？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "出版方章节和采访转载均已分别归档。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "将研发调查、客户证词与后续经营结果对读。"
+        }
+      ],
+      "scope_zh": "尚未确认费雪本人明确荐读的作品，引用外部数据另计。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-005",
+        "FRD-007"
+      ]
+    },
+    {
+      "document_id": "FRD-009",
+      "path": "investor-archive/duan.md",
+      "title_zh": "段永平的问答、经营判断与案例回看",
+      "title_en": "Duan Yongping on revisiting business decisions",
+      "kind": "source_guide",
+      "category": "investor_archive",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-27",
+      "indexed_on": "2026-12-27",
+      "topics_zh": [
+        "段永平",
+        "企业文化",
+        "问答"
+      ],
+      "topics_en": [
+        "Duan Yongping",
+        "culture",
+        "Q&A"
+      ],
+      "question_zh": "如何区分当时的投资逻辑与后来复盘？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "两册整理版和四份交流材料已入库，选编本与原帖分别登记。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "沿通用电气案例核对观点变化，再追溯推荐文章。"
+        }
+      ],
+      "scope_zh": "选编与访谈转载须继续核对原帖、原始录音及上下文。",
+      "related_ids": [
+        "FRD-004",
+        "FRD-005",
+        "FRD-006"
+      ]
     }
-  ]
+  ],
+  "priorities": [{"level": "P0", "name_zh": "股票数据库", "scope": "证券、财报与训练数据的来源和版本"}, {"level": "P0", "name_zh": "五位投资人文献档案", "scope": "文章、手稿影像、书信、会议、访谈和延伸阅读"}]
 }

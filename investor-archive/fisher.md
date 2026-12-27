@@ -1,0 +1,40 @@
+---
+document_id: "FRD-008"
+title_zh: "菲利普·费雪的原著、调研与证据边界"
+title_en: "Philip Fisher on field research"
+language: "zh-CN"
+kind: "source_guide"
+evidence_as_of: "2026-12-27"
+indexed_on: "2026-12-27"
+---
+
+# 菲利普·费雪的原著、调研与证据边界
+
+<!-- BEGIN GENERATED READING SUMMARY -->
+## 阅读摘要 · Reading Summary
+
+**核心问题：** 怎样交叉验证研发优势？
+
+- [LOCAL_RESULT] [AS_OF:2026-12-27] 出版方章节和采访转载均已分别归档。
+- [PROPOSAL] 将研发调查、客户证词与后续经营结果对读。
+
+**适用边界：** 尚未确认费雪本人明确荐读的作品，引用外部数据另计。
+
+**相关文档：** [FRD-004 五位投资人文献档案](README.md)；[FRD-005 巴菲特的股东信、书信与资本配置](buffett.md)；[FRD-007 彼得·林奇的专栏、访谈与选股线索](lynch.md)
+
+[返回总目录 · Research Index](../README.md)
+<!-- END GENERATED READING SUMMARY -->
+
+## 从作者与版本辨认开始
+
+- [Wiley 公开章节 PF-first](https://catalogimages.wiley.com/images/db/pdf/9780471445500.excerpt.pdf)是《Common Stocks and Uncommon Profits》第一章，印刷页 34–43。[出版目录](https://www.wiley.com/en-us/common-stocks-and-uncommon-profits-and-other-writings-2nd-edition-p-9781119143130)区分了父亲 Philip A. Fisher 的正文和儿子 Kenneth L. Fisher 的前置文字。
+- [PF-paths](https://catalogimages.wiley.com/images/db/pdf/9780470139493.excerpt.pdf)是 Wiley 发布的《Paths to Wealth Through Common Stocks》节选，文件共 69 页。读第一章时应分别记录企业管理进步与外部经济条件。
+- [1987 年 Forbes 访谈转载](https://focusedcompounding.com/wp-content/uploads/2017/06/39569207-Warren-Buffett-on-Phil-Fisher.pdf)第 1 页的推荐来自巴菲特，问答从第 2 页开始。不可把引言观点记作费雪本人意见。
+
+## 一项可复核的研究问题
+
+[FACT] PF-first 的印刷页 37、40–41 引用了研发调查和银行信函。它们证明费雪使用过这些资料，当前没有足够证据把它们登记为他本人推荐的读物。
+
+[DISCUSSION] 研发费用增加可能来自投入规模、价格变化或统计口径。若主张某家公司研发优势扩大，应寻找客户复购、新产品收入、兑现时间和失败项目，并与同行比较。若研发支出上升而新产品反复延期，先保留相反解释。
+
+优先补全四部著作的版本与访谈原刊，以及有原句位置的本人荐读。[Goodman 馆藏目录](https://www.bu.edu/library/wp-assets/finding-aids/Goodman-George-JW-1377.pdf#page=69)的相关节目草稿仅作寻访线索。

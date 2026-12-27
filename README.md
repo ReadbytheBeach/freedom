@@ -1,8 +1,15 @@
 # 自由研究 Freedom Research
 
-以中文保存可复核、可追踪的研究文档。当前首先收录 A 股质量成长研究：从药明康德与瑞芯微的两种投资优点出发，扩展到全 A 股量化筛选与前十名风险收益比较。
+**两项研究工作并列最高优先级 P0，分别是五位投资人的文献保存与股票数据库建设。**
 
-An evidence-aware research archive. The current series covers A-share quality-growth screening, company comparison, valuation, cash-flow quality, and explicit counter-risks. Most full documents are in Chinese; navigation and retrieval topics are bilingual.
+|研究方向|从这里开始|
+|---|---|
+|五位投资人文献档案|[五人导读](investor-archive/README.md) · [逐件目录](investor-archive/catalog.csv) · [推荐与引用关系](investor-archive/reading.csv)|
+|股票数据库与企业质量研究|[市场筛选方法](a-share-quality-growth-research/02-market-screen.zh-CN.md) · [历史研究数据](a-share-quality-growth-research/data/) · [股票分析与训练记录](work/stock-analysis-training/)|
+
+原件保存在独立本机 Git 库，公开文献目录提供来源、版本、核验状态及校验值。文献保存和市场研究分别记录进度。每日市场信息的数量限制不适用于文献归档。
+
+The investor archive and the equity research database share top priority. The public archive contains research notes, source records and checksums. Original files without confirmed redistribution permission stay in a separate local repository.
 
 ## 从哪里开始 Start here
 
@@ -13,6 +20,15 @@ An evidence-aware research archive. The current series covers A-share quality-gr
 
 <!-- BEGIN GENERATED RESEARCH INDEX -->
 ## 推荐阅读路径 · Suggested Reading Routes
+
+### 从原始资料到五位投资人的研究问题 · From documents to research questions
+
+1. [FRD-004 五位投资人文献档案](investor-archive/README.md)
+2. [FRD-005 巴菲特的股东信、书信与资本配置](investor-archive/buffett.md)
+3. [FRD-006 芒格的草稿、主席信与判断修正](investor-archive/munger.md)
+4. [FRD-007 彼得·林奇的专栏、访谈与选股线索](investor-archive/lynch.md)
+5. [FRD-008 菲利普·费雪的原著、调研与证据边界](investor-archive/fisher.md)
+6. [FRD-009 段永平的问答、经营判断与案例回看](investor-archive/duan.md)
 
 ### 从两种优点到完整筛选 · From two sources of quality to a complete screen
 
@@ -27,6 +43,17 @@ An evidence-aware research archive. The current series covers A-share quality-gr
 3. [FRD-001 药明康德与瑞芯微：现金流、订单、端侧AI与估值比较](a-share-quality-growth-research/01-wuxi-vs-rockchip.zh-CN.md)
 
 ## 研究索引 · Research Index
+
+### 五位投资人文献档案 · Investor archive
+
+| ID | 中文文档 | English Title | 类型 · Type | 证据日期 · As Of |
+|---|---|---|---|---|
+| FRD-004 | [五位投资人文献档案](investor-archive/README.md) | Investor archive and source register | 文献导读 · Source guide | 2026-12-27 |
+| FRD-005 | [巴菲特的股东信、书信与资本配置](investor-archive/buffett.md) | Warren Buffett on capital allocation | 文献导读 · Source guide | 2026-12-27 |
+| FRD-006 | [芒格的草稿、主席信与判断修正](investor-archive/munger.md) | Charlie Munger on revising judgments | 文献导读 · Source guide | 2026-12-27 |
+| FRD-007 | [彼得·林奇的专栏、访谈与选股线索](investor-archive/lynch.md) | Peter Lynch on research leads | 文献导读 · Source guide | 2026-12-27 |
+| FRD-008 | [菲利普·费雪的原著、调研与证据边界](investor-archive/fisher.md) | Philip Fisher on field research | 文献导读 · Source guide | 2026-12-27 |
+| FRD-009 | [段永平的问答、经营判断与案例回看](investor-archive/duan.md) | Duan Yongping on revisiting business decisions | 文献导读 · Source guide | 2026-12-27 |
 
 ### 公司比较与商业模式 · Company Comparison and Business Models
 
