@@ -15,7 +15,7 @@ indexed_on: "2026-12-27"
 
 **核心问题：** 怎样交叉验证研发优势？
 
-- [LOCAL_RESULT] [AS_OF:2026-12-27] 出版方章节和采访转载均已分别归档。
+- [LOCAL_RESULT] [AS_OF:2026-12-27] 已按两份 Wiley 目录核对四种著作，另存两份节选及 1987、1996 年访谈转载。
 - [PROPOSAL] 将研发调查、客户证词与后续经营结果对读。
 
 **适用边界：** 尚未确认费雪本人明确荐读的作品，引用外部数据另计。
@@ -24,6 +24,17 @@ indexed_on: "2026-12-27"
 
 [返回总目录 · Research Index](../README.md)
 <!-- END GENERATED READING SUMMARY -->
+
+## 四部著作的阅读地图
+
+|作品|可核对的位置|本机覆盖|
+|---|---|---|
+|Common Stocks and Uncommon Profits|[Wiley 合刊目录](https://catalogimages.wiley.com/images/db/pdf/9780471445500.toc.pdf)第一部分|第一章，印刷页 34–43|
+|Paths to Wealth Through Common Stocks|[Wiley 单行本目录](https://catalogimages.wiley.com/images/db/pdf/9780470139493.toc.pdf)列出五部分|第一部分第 1–69 页|
+|Conservative Investors Sleep Well|合刊第二部分，印刷页 176 起|目录|
+|Developing an Investment Philosophy|合刊第三部分，印刷页 226 起|目录|
+
+[1996 年访谈转载](https://investorkurs.no/philip-fisher-intervju-1996/)保留了关于管理层能否接受批评的问答。转载页含编者的挪威语说明，核对时只引用能确定发言者的段落，仍待查原刊。可沿研发项目追问，谁有权提出反对意见、预算何时调整、失败项目如何复盘。若材料只列成功案例，就无法判断异议是否真的被采纳。
 
 ## 从作者与版本辨认开始
 

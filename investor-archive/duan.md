@@ -15,7 +15,7 @@ indexed_on: "2026-12-27"
 
 **核心问题：** 如何区分当时的投资逻辑与后来复盘？
 
-- [LOCAL_RESULT] [AS_OF:2026-12-27] 两册整理版和四份交流材料已入库，选编本与原帖分别登记。
+- [LOCAL_RESULT] [AS_OF:2026-12-27] 两册问答选编建立了 72 个定位点，另列 1998 年起的发言整理、报道与访谈。
 - [PROPOSAL] 沿通用电气案例核对观点变化，再追溯推荐文章。
 
 **适用边界：** 选编与访谈转载须继续核对原帖、原始录音及上下文。
@@ -24,6 +24,13 @@ indexed_on: "2026-12-27"
 
 [返回总目录 · Research Index](../README.md)
 <!-- END GENERATED READING SUMMARY -->
+
+## 同一事件怎样核对多个版本
+
+- 经营阶段先读[1999 年人大讲话同期记录](https://tech.sina.com.cn/news/review/1999-12-07/12741.shtml)，再查 DY-oral04 对应整理。DY-oral01 至 DY-oral31 中本批增存 29 份，原有 2006 年网易与新浪访谈分别使用 DY-netease 和 DY-2006。
+- 对照[午餐后网易访谈整理](https://www.ayaseeri.com/duanyongping-2007nianyubafeitegongjinwucanhouwangyizhuanfang)与[同期媒体摘编](https://news.sina.com.cn/c/2007-05-24/093011884437s.shtml)。二者都是事后叙述，不宜据此还原巴菲特的逐字发言。
+- [2011 年浙大校方报道](https://www.zju.edu.cn/2011/0626/c32862a62967/pagem.htm)与 DY-oral25 对读。前者确认场合及发言要点，后者保留较长文字。DY-oral30 和 DY-fanglue 是《方略》同一场对谈的不同载体。
+- 两册 [分篇索引](sections.csv)共 72 条。[投资逻辑篇第 318–322 页](https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf#page=318)的书目问答按主题编排。2010 年 5 月与 7 月的回答不能拼成一次对话。对企业管理者、初学者和一般读者的建议应分别记录。
 
 ## 原帖、选编与转载
 

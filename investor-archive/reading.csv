@@ -1,11 +1,11 @@
 ﻿person,relation,author,work,source_id,locator,related_copy,evidence_access,source_url
 巴菲特,明确荐读,查理·芒格,1988 年 Wesco 主席信,WB-1988,检索 starts on page 52,CM-1988,已保存,https://berkshirehathaway.com/letters/1988.html
-巴菲特,明确荐读,Jamie Dimon,J.P. Morgan 年度股东信,WB-2011,PDF 第 5 页，原文未指明特定版本,,已保存,https://berkshirehathaway.com/letters/2011ltr.pdf
+巴菲特,明确荐读,Jamie Dimon,J.P. Morgan 年度股东信,WB-2011,PDF 第 5 页，未指明年份。附 2017 年度的后续示例,EX-dimon,已保存,https://berkshirehathaway.com/letters/2011ltr.pdf
 巴菲特,高度评价,Philip A. Fisher,Common Stocks and Uncommon Profits,WB-2012,PDF 第 20 页，谈第 7 章，目标文件仅存首章,PF-first,已保存,https://berkshirehathaway.com/letters/2012ltr.pdf
 巴菲特,高度评价,Benjamin Graham,The Intelligent Investor,WB-2013,PDF 第 19–20 页，回忆购买经过,,已保存,https://berkshirehathaway.com/letters/2013ltr.pdf
 巴菲特,高度评价,Benjamin Graham 与 David Dodd,Security Analysis,WB-2012,PDF 第 20 页，指定 1940 年版,,已保存,https://berkshirehathaway.com/letters/2012ltr.pdf
 巴菲特,高度评价,William Thorndike Jr.,The Outsiders,WB-2012,PDF 第 21 页，特别指出 Tom Murphy 一章,,已保存,https://berkshirehathaway.com/letters/2012ltr.pdf
-巴菲特,明确荐读,John C. Bogle,The Clash of the Cultures,WB-2012,PDF 第 21 页,,已保存,https://berkshirehathaway.com/letters/2012ltr.pdf
+巴菲特,明确荐读,John C. Bogle,The Clash of the Cultures,WB-2012,PDF 第 21 页，现存被荐书第 9 章,EX-bogle9,已保存,https://berkshirehathaway.com/letters/2012ltr.pdf
 巴菲特,明确荐读,Laura Rittenhouse,Investing Between the Lines,WB-2012,PDF 第 21 页,,已保存,https://berkshirehathaway.com/letters/2012ltr.pdf
 巴菲特,高度评价,Phil Knight,Shoe Dog,WB-2016,PDF 第 26 页,,已保存,https://berkshirehathaway.com/letters/2016ltr.pdf
 芒格,明确荐读,Robert G. Hagstrom,The Warren Buffett Portfolio,BR-1999,下午场第 24 节，检索 Hagstrom,,已保存,https://berkshireletters.com/1999/meeting/
@@ -13,9 +13,9 @@
 芒格,明确荐读,David S. Landes,The Wealth and Poverty of Nations,BR-1999,下午场第 24 节，检索 Landes,,已保存,https://berkshireletters.com/1999/meeting/
 芒格,明确荐读,John Gribbin 与 Mary Gribbin,Ice Age,BR-2002,上午场第 24 节，检索 Ice Age，书名另参出版附录,,已保存,https://berkshireletters.com/2002/meeting/
 芒格,明确荐读,Arthur Herman,How the Scots Invented the Modern World,BR-2002,上午场第 24 节，检索 Scots，口述题名有差异,,已保存,https://berkshireletters.com/2002/meeting/
-彼得·林奇,合著荐读,Robert Heilbroner,The Worldly Philosophers,PL-learn,与 John Rothchild 合著，第一章 The Dawn of Capitalism 小节，只指向被荐书第一章,,仅线索,https://www.simonandschuster.com/books/Learn-to-Earn/Peter-Lynch/9780684811635
-彼得·林奇,合著荐读,NAIC,Better Investing 及配套学习资源,PL-beating,与 John Rothchild 合著，第一章 The Miracle of St. Agnes 末段,,仅线索,https://www.simonandschuster.com/books/Beating-the-Street/Peter-Lynch/9780671891633
-彼得·林奇,署名荐语,Frederick R. Kobrick,The Big Money,PL-kobrick,出版方 Raves and Reviews 首条,,仅线索,https://www.simonandschuster.com/books/The-Big-Money/Frederick-R-Kobrick/9780743288750
+彼得·林奇,合著荐读,Robert Heilbroner,The Worldly Philosophers,PL-learnTrade,与 John Rothchild 合著，第一章 The Dawn of Capitalism 小节，只指向被荐书第一章,,已保存,https://www.simonandschuster.net/books/Learn-to-Earn/Peter-Lynch/9780684811635
+彼得·林奇,合著荐读,NAIC,Better Investing 及配套学习资源,PL-beatingTrade,与 John Rothchild 合著，第一章 The Miracle of St. Agnes 末段,,已保存,https://www.simonandschuster.net/books/Beating-the-Street/Peter-Lynch/9780671891633
+彼得·林奇,署名荐语,Frederick R. Kobrick,The Big Money,PL-blurbTrade,出版方 Raves and Reviews 首条,,已保存,https://www.simonandschuster.net/books/The-Big-Money/Frederick-R-Kobrick/9780743288750
 菲利普·费雪,资料引用,Business Week 等刊物,1956 至 1957 年企业研发调查,PF-first,印刷页 37，无明确荐读表述,,已保存,https://catalogimages.wiley.com/images/db/pdf/9780471445500.excerpt.pdf
 菲利普·费雪,资料引用,First National City Bank of New York,1956 年 12 月信函,PF-first,印刷页 40–41，无明确荐读表述,,已保存,https://catalogimages.wiley.com/images/db/pdf/9780471445500.excerpt.pdf
 段永平,明确荐读,Warren E. Buffett,The Superinvestors of Graham-and-Doddsville,DY-invest,PDF 第 47 页，2010-04-02 博文，选编本,WB-dodd,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
@@ -25,3 +25,48 @@
 段永平,明确荐读,Jim Collins 与 Jerry I. Porras,基业长青,DY-business,PDF 第 93 页，企业文化第 32 问，2019-03-21,,已保存,https://xqdoc.imedao.com/174ba2bddaa1193fe87376f8.pdf
 段永平,明确荐读,Jim Collins,从优秀到卓越,DY-business,PDF 第 93 页，企业文化第 32 问，2019-03-21,,已保存,https://xqdoc.imedao.com/174ba2bddaa1193fe87376f8.pdf
 段永平,明确荐读,Warren E. Buffett,巴菲特给股东的信,DY-letters,2024-11-28 账号回复，未指明哪一年，原站正文待保存,,仅线索,https://xueqiu.com/1247347556/314574207
+芒格与考夫曼,联合书目,Ron Chernow,"Titan: The Life of John D. Rockefeller, Sr.",CM-reading,"出版附录第 1 条，Random House, 1998",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Robert B. Cialdini,Influence: The Psychology of Persuasion,CM-reading,"出版附录第 2 条，HarperCollins, 2009",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Richard Dawkins,The Selfish Gene,CM-reading,"出版附录第 3 条，Oxford University Press, 1989",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Jared M. Diamond,"Guns, Germs, and Steel: The Fates of Human Societies",CM-reading,"出版附录第 4 条，W. W. Norton, 2017",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Jared M. Diamond,The Third Chimpanzee: The Evolution and Future of the Human Animal,CM-reading,"出版附录第 5 条，HarperCollins, 2006",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Harvey S. Firestone and Samuel Crowther,Men and Rubber: The Story of Business,CM-reading,"出版附录第 6 条，Doubleday, Page, 1926",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,"Roger Fisher, William Ury, and Bruce Patton",Getting to Yes: Negotiating Agreement without Giving In,CM-reading,"出版附录第 7 条，Random House, 2003",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Benjamin Franklin,The Autobiography of Benjamin Franklin,CM-reading,"出版附录第 8 条，Cassell and Company, 1897。附不同版本的电子本",EX-franklin,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,John Gribbin,"Deep Simplicity: Chaos, Complexity, and the Emergence of Life",CM-reading,"出版附录第 9 条，Penguin Books Limited, 2009",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,John Gribbin and Mary Gribbin,Ice Age,CM-reading,"出版附录第 10 条，Allen Lane/Penguin Press, 2001",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Andrew S. Grove,Only the Paranoid Survive: How to Exploit the Crisis Points that Challenge Every Company and Career,CM-reading,"出版附录第 11 条，HarperCollins, 1998",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Robert G. Hagstrom,The Warren Buffett Portfolio: Mastering the Power of the Focus Investment Strategy,CM-reading,"出版附录第 12 条，Wiley, 2000",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Garrett Hardin,"Living within Limits: Ecology, Economics, and Population Taboos",CM-reading,"出版附录第 13 条，Oxford University Press, 1995",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Arthur Herman,How the Scots Invented the Modern World: The True Story of How Western Europe’s Poorest Nation Created Our World and Everything in It,CM-reading,"出版附录第 14 条，Crown, 2007",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,David S. Landes,The Wealth and Poverty of Nations: Why Some Are So Rich and Some So Poor,CM-reading,"出版附录第 15 条，W. W. Norton, 1999",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Frank Partnoy,Fiasco: The Inside Story of a Wall Street Trader,CM-reading,"出版附录第 16 条，Penguin Publishing Group, 1999",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Matt Ridley,Genome: The Autobiography of a Species in 23 Chapters,CM-reading,"出版附录第 17 条，HarperCollins Publishers, 2017",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Les Schwab,"Les Schwab: Pride in Performance, Keep It Going!",CM-reading,"出版附录第 18 条，L. Schwab, 1986",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Gino Segre,"A Matter of Degrees: What Temperature Reveals about the Past and Future of Our Species, Planet, and Universe",CM-reading,"出版附录第 19 条，Penguin Publishing Group, 2003",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Herbert A. Simon,Models of My Life,CM-reading,"出版附录第 20 条，MIT Press, 1996",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Irving Stone,"Men to Match My Mountains: The Opening of the West, 1840–1900",CM-reading,"出版附录第 21 条，Penguin Publishing Group, 1986",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Joseph Frazier Wall,Andrew Carnegie,CM-reading,"出版附录第 22 条，Oxford University Press, 1970",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Robert Wright,Three Scientists and Their Gods: Looking for Meaning in an Age of Information,CM-reading,"出版附录第 23 条，Times Books, 1988",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+芒格与考夫曼,联合书目,Peter D. Kaufman,Poor Charlie’s Almanack: The Essential Wit and Wisdom of Charles T. Munger,CM-reading,"出版附录第 24 条，Stripe Press, 2023",,已保存,https://stripe.press/poor-charlies-almanack/recommended-reading
+巴菲特,明确荐读,Barbara Stewart,财险业竞争分析，1980 年 10 月论文,WB-1980,网页检索 Barbara Stewart，信中未列题名,,已保存,https://berkshirehathaway.com/letters/1980.html
+巴菲特,明确荐读,Chubb Corporation,Chubb 年报,WB-1980,同段建议订阅年报，未限定年份,,已保存,https://berkshirehathaway.com/letters/1980.html
+巴菲特,高度评价,Benjamin Graham,The Intelligent Investor,WB-1984,网页检索 best book on investing,,已保存,https://berkshirehathaway.com/letters/1984.html
+巴菲特,明确荐读,Jack Welch 与 John A. Byrne,Jack: Straight from the Gut,WB-2001,PDF 第 8 页，与芒格共同读过，推荐语在巴菲特信中,,已保存,https://berkshirehathaway.com/letters/2001pdf.pdf
+巴菲特,高度评价,Maggie Mahar,Bull!,WB-2003,PDF 第 20 页,,已保存,https://berkshirehathaway.com/letters/2003ltr.pdf
+巴菲特,明确荐读,Bethany McLean 与 Peter Elkind,The Smartest Guys in the Room,WB-2003,PDF 第 20 页,,已保存,https://berkshirehathaway.com/letters/2003ltr.pdf
+巴菲特,明确荐读,Robert E. Rubin 与 Jacob Weisberg,In an Uncertain World,WB-2003,PDF 第 20 页，信中简称 Bob Rubin,,已保存,https://berkshirehathaway.com/letters/2003ltr.pdf
+巴菲特,明确荐读,Graham Allison,Nuclear Terrorism: The Ultimate Preventable Catastrophe,WB-2004,PDF 第 24 页，面向关注国家安全的读者,,已保存,https://berkshirehathaway.com/letters/2004ltr.pdf
+巴菲特,明确荐读,Fred Schwed Jr.,Where Are the Customers’ Yachts?,WB-2014,PDF 第 5 页,,已保存,https://berkshirehathaway.com/letters/2014ltr.pdf
+巴菲特,明确荐读,John C. Bogle,The Little Book of Common Sense Investing,WB-2014,PDF 第 18 页，关联初版第一章，另有修订节选 EX-bogle17,EX-bogle1,已保存,https://berkshirehathaway.com/letters/2014ltr.pdf
+巴菲特,高度评价,Jeremy Miller,Warren Buffett’s Ground Rules,WB-2015,PDF 第 27 页，称赞其对合伙人时期的研究,,已保存,https://berkshirehathaway.com/letters/2015ltr.pdf
+巴菲特,明确荐读,Bill Gates,Source Code,WB-2024,PDF 第 3 页,,已保存,https://berkshirehathaway.com/letters/2024ltr.pdf
+段永平,明确荐读,Warren E. Buffett,巴菲特给股东的信,DY-invest,PDF 第 318 页，2010-02-09，未指定年份,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,明确荐读,编者未指明,巴菲特名言录,DY-invest,PDF 第 319 页，2010-07-08，未指定版本,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,明确荐读,Jack Welch 与 John A. Byrne,韦尔奇自传,DY-invest,PDF 第 319 页，2010-07-08，未指定版本,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,提及书名,Jack Welch 与 Suzy Welch,Winning,DY-invest,PDF 第 319 页，2010-05-10，确认书名，不能当作 7 月的同次问答,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,明确荐读,Robert T. Kiyosaki 等,富爸爸穷爸爸,DY-invest,PDF 第 319 页，2010-07-08，原文题名顺序相反，属有空可读,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,明确荐读,严行方,巴菲特忠告中国股民,DY-invest,PDF 第 322 页，2011-01-04，面向初学者，作者依回答所述,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,作序,任俊杰,穿过迷雾,DY-invest,PDF 第 76 页，2016-08-30，只有序文节录,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,明确荐读,Jim Collins 与 Jerry I. Porras,基业长青,DY-invest,PDF 第 319 页，2010-11-02，面向企业管理者,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf
+段永平,明确荐读,Jim Collins,从优秀到卓越,DY-invest,PDF 第 319 页，2010-11-02，面向企业管理者,,已保存,https://xqdoc.imedao.com/17637ddde2f3d3feec8ee8c2.pdf

@@ -61,6 +61,30 @@ def check(originals=None):
         require(r["locator"] and r["person"] and r["relation"], r["work"])
         if r["related_copy"]:
             require(records[r["related_copy"]]["sha256"], r["work"])
+    sections = rows("sections.csv")
+    unique_sections = set()
+    for row in sections:
+        key = row["source_id"]
+        src = records[key]
+        page = int(row["pdf_page"])
+        identity = (key, page, row["title"])
+        require(src["format"] == "pdf" and 1 <= page <= int(src["pdf_pages"]), identity)
+        require(row["credit"] and identity not in unique_sections, identity)
+        unique_sections.add(identity)
+        if row["parallel_copy"]:
+            require(records[row["parallel_copy"]]["sha256"], identity)
+    gaps = rows("gaps.csv")
+    missing = {key for key, r in records.items() if r["status"] == "仅线索"}
+    require(len(gaps) == len(missing) and {r["source_id"] for r in gaps} == missing, "Gap coverage")
+    for row in gaps:
+        key = row["source_id"]
+        require(row["url"] == records[key]["url"] and row["next_check"] and row["obstacle"], key)
+        for related in row["related_only"].split():
+            require(records[related]["sha256"], (key, related))
+    if originals:
+        for name in ("catalog.csv", "sections.csv", "reading.csv", "gaps.csv"):
+            require((originals / name).read_bytes() == (ARCHIVE / name).read_bytes(), name)
+    print(f"{len(sections)} section entries, {len(gaps)} source gaps.")
     for p in ARCHIVE.glob("*.md"):
         for u in re.findall(r"\]\(([^)]+)\)", p.read_text()):
             if not u.startswith("https://"):

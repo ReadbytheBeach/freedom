@@ -15,7 +15,7 @@ indexed_on: "2026-12-27"
 
 **核心问题：** 企业扩张要投入多少额外资本？
 
-- [LOCAL_RESULT] [AS_OF:2026-12-27] 公司公布的 1977 至 2024 年股东信逐年登记，早年文字版另列。
+- [LOCAL_RESULT] [AS_OF:2026-12-27] 已保存 1977 至 2024 年股东信，另将 28 份合伙人通信扫描件与合编本对照。
 - [PROPOSAL] 比较利润增长相近公司的现金需求，追踪新增投入何时兑现。
 
 **适用边界：** 手写照片、签名信与第三方会议转录的证明力不同。
@@ -24,6 +24,14 @@ indexed_on: "2026-12-27"
 
 [返回总目录 · Research Index](../README.md)
 <!-- END GENERATED READING SUMMARY -->
+
+## 从合伙人时期到定价权
+
+[1951 年 GEICO 文章重印](https://www.talkativeman.com/img/Warren_Buffett_-_The_Security_I_Like_Best.pdf)和 [1956 年合伙协议录文](https://warren-buffett-archive.vercel.app/doc/1956-05-01-buffett-partnership-agreement)分别代表个股分析与制度安排。后者不能填补首封年度信的缺口。
+
+[合伙人通信合编本](https://assets.empirefinancialresearch.com/uploads/2021/02/Buffett-partnership-letters-1957-70-Tilson.pdf)第 1 页自称第二封年信，讨论 1957 年。第 113 页回看首个十年，第 149 页开始讨论结束合伙，第 181 页是 1973 年 8 月通信。文件名中的年份未覆盖附后的全部材料。[分篇索引](sections.csv)将 28 封 [RBCPA 单件扫描](https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/)对到汇编。1958 年业绩与 1959 年信件日期可同时成立，不能仅凭年份去重。
+
+把 [2010 年金融危机调查委员会访谈第 4 页](https://fraser.stlouisfed.org/files/docs/historical/fct/fcic/fcic_interview_2_buffett_20100526.pdf#page=4)与[五十周年回顾第 4 页](https://berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%202014.pdf#page=4)放在一起读。前者给出提价后能否留住客户的问题，后者给出喜诗糖果的例子。回到实际公司时，要把客单价、购买频次和销量拆开，检查利润是否依靠短期涨价维持。
 
 ## 文本与影像
 

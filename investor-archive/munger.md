@@ -15,7 +15,7 @@ indexed_on: "2026-12-27"
 
 **核心问题：** 哪些证据会让投资者修正判断？
 
-- [LOCAL_RESULT] [AS_OF:2026-12-27] 保存了 1984 年打字草稿影本、Wesco 主席信及不同年度的会议记录。
+- [LOCAL_RESULT] [AS_OF:2026-12-27] 已保存打字草稿、Wesco 主席信与误判心理学两种版本，联合书目另列 24 条。
 - [PROPOSAL] 把收缩高风险业务的原因与后来发生的损失放在一起核对。
 
 **适用边界：** 打字草稿作者归属待核，笔记不等于原始录音。
@@ -25,10 +25,16 @@ indexed_on: "2026-12-27"
 [返回总目录 · Research Index](../README.md)
 <!-- END GENERATED READING SUMMARY -->
 
+## 讲稿怎样变成书中章节
+
+从 CM-wp3 的 1995 年材料开始，比较[出版前改写版转载](https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-psychology-of-human-misjud/ThePsychologyofHumanMisjudment.pdf)与[出版社第十一讲](https://stripe.press/poor-charlies-almanack/talk-eleven)。改写转载共 52 页。不要把增订段落倒推成 1995 年现场原话。另可交叉阅读[五十周年回顾](https://berkshirehathaway.com/SpecialLetters/CTM%20past%20present%20future%202014.pdf)与 [2023 年 Acquired 对谈](https://www.acquired.fm/episodes/charlie-munger)，核对他如何描述授权、激励与继任。
+
+[联合书目](https://stripe.press/poor-charlies-almanack/recommended-reading)在页面中同时署名 Charlie Munger 和 Peter Kaufman。CM-reading 是从出版方公开书目数据生成的本地目录，保留全部 24 条题名、作者和版次，末条为《穷查理宝典》本书。附录第 8 条的富兰克林自传已找到[另一电子版本](https://www.gutenberg.org/cache/epub/20203/pg20203-images.html)，不可直接沿用附录版次的页码。
+
 ## 三种需要分别辨认的记录
 
 - [1984 年 1 月 26 日股市评论，CM-draft](https://worldlypartners.com/wp-content/uploads/2024/01/1984-opinion-piece-on-the-stock-market.pdf)首页可见 DRAFT，为五页打字稿。归属依据是 [Worldly Partners 专题馆](https://worldlypartners.com/charlie-munger-archive/)，尚无独立签署或手迹鉴定。另存[同年书面证词](https://worldlypartners.com/wp-content/uploads/2024/04/1984-Charlie-Munger-Testimony.pdf)，二者分别编号。
-- 1977–1982 年 Blue Chip Stamps 和 1983–1996 年 Wesco 取自上述专题馆。1997–2009 年使用[公司公布的 13 封 Wesco 主席信](https://www.berkshirehathaway.com/wesco/WescoHome.html)。另可查 [2014 年伯克希尔信合刊，PDF 第 38–42 页](https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=38)中的芒格专文，文件只在 WB-2014 计一次。
+- 1977–1982 年 Blue Chip Stamps 和 1983–1996 年 Wesco 取自上述专题馆。1997–2009 年使用[公司公布的 13 封 Wesco 主席信](https://www.berkshirehathaway.com/wesco/WescoHome.html)。另可查 [2014 年伯克希尔信合刊，PDF 第 38–42 页](https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=38)中的芒格专文，合刊归在 WB-2014，另有 CM-50 单篇版。
 - Wesco 1999–2011 年资料包括现场笔记及节选。Daily Journal 2013–2015 年为笔记，2016–2023 年主要为转录。演讲改写版与现场版本应分开，例如 [Stripe Press 的第十一讲](https://stripe.press/poor-charlies-almanack/talk-eleven)与 CM-wp3 所收 1995 年演讲整理。
 
 ## 判断发生了什么变化

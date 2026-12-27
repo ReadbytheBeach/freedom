@@ -4,7 +4,7 @@
 
 |研究方向|从这里开始|
 |---|---|
-|五位投资人文献档案|[五人导读](investor-archive/README.md) · [逐件目录](investor-archive/catalog.csv) · [推荐与引用关系](investor-archive/reading.csv)|
+|五位投资人文献档案|[五人导读](investor-archive/README.md) · [逐件目录](investor-archive/catalog.csv) · [分篇索引](investor-archive/sections.csv) · [推荐与引用](investor-archive/reading.csv) · [待补来源](investor-archive/gaps.csv)|
 |股票数据库与企业质量研究|[市场筛选方法](a-share-quality-growth-research/02-market-screen.zh-CN.md) · [历史研究数据](a-share-quality-growth-research/data/) · [股票分析与训练记录](work/stock-analysis-training/)|
 
 原件保存在独立本机 Git 库，公开文献目录提供来源、版本、核验状态及校验值。文献保存和市场研究分别记录进度。每日市场信息的数量限制不适用于文献归档。
