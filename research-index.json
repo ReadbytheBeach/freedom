@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/freedom",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-27",
+  "updated_on": "2026-12-28",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {"id": "investor_archive", "title_zh": "五位投资人文献档案", "title_en": "Investor archive"},
@@ -29,7 +29,7 @@
     {
       "title_zh": "从两种优点到完整筛选",
       "title_en": "From two sources of quality to a complete screen",
-      "document_ids": ["FRD-001", "FRD-002", "FRD-003"]
+      "document_ids": ["FRD-001", "FRD-002", "FRD-003", "FRD-010"]
     },
     {
       "title_zh": "直接查看前十名与反证风险",
@@ -329,6 +329,43 @@
         "FRD-004",
         "FRD-005",
         "FRD-006"
+      ]
+    },
+    {
+      "document_id": "FRD-010",
+      "path": "research-pools/README.md",
+      "title_zh": "两个企业研究池与个股报告",
+      "title_en": "Company research pools and reports",
+      "kind": "screening_report",
+      "category": "market_screening",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-28",
+      "indexed_on": "2026-12-28",
+      "topics_zh": [
+        "长期优质企业",
+        "上市未满三年",
+        "个股报告"
+      ],
+      "topics_en": [
+        "Business quality",
+        "Recent listings",
+        "Company reports"
+      ],
+      "question_zh": "如何区分研究提名、正式入池与持续复核？",
+      "reading_summary": [
+        {
+          "tag": "LOCAL_RESULT",
+          "text_zh": "首期东鹏饮料进入长期优质池，农夫山泉、智谱和 MiniMax 待确认。两池共用 20 个名额。"
+        },
+        {
+          "tag": "PROPOSAL",
+          "text_zh": "按十个自然日更新正式成员报告，分别跟踪经营证据、风险与长期回报。"
+        }
+      ],
+      "scope_zh": "首期记录的证据日为 2026-12-28。滚动名单与归档报告各有日期，研究状态不代表持仓或交易。",
+      "related_ids": [
+        "FRD-002",
+        "FRD-003"
       ]
     }
   ],

@@ -6,6 +6,7 @@
 |---|---|
 |五位投资人文献档案|[五人导读](investor-archive/README.md) · [逐件目录](investor-archive/catalog.csv) · [分篇索引](investor-archive/sections.csv) · [推荐与引用](investor-archive/reading.csv) · [复核笔记](investor-archive/reviewed.csv) · [待补来源](investor-archive/gaps.csv)|
 |股票数据库与企业质量研究|[市场筛选方法](a-share-quality-growth-research/02-market-screen.zh-CN.md) · [历史研究数据](a-share-quality-growth-research/data/) · [股票分析与训练记录](work/stock-analysis-training/)|
+|企业研究池与个股 PPT|[长期优质池](research-pools/lists/long-term.md) · [上市未满三年潜力池](research-pools/lists/under-three.md) · [报告索引与研究方法](research-pools/README.md)|
 
 原件保存在独立本机 Git 库，公开文献目录提供来源、版本、核验状态及校验值。文献保存和市场研究分别记录进度。每日市场信息的数量限制不适用于文献归档。
 
@@ -35,6 +36,7 @@ The investor archive and the equity research database share top priority. The pu
 1. [FRD-001 药明康德与瑞芯微：现金流、订单、端侧AI与估值比较](a-share-quality-growth-research/01-wuxi-vs-rockchip.zh-CN.md)
 2. [FRD-002 A股质量成长筛选：六只代表、111只严格初筛与口径差异](a-share-quality-growth-research/02-market-screen.zh-CN.md)
 3. [FRD-003 全A质量成长前十：入选理由、估值容错与反证风险](a-share-quality-growth-research/03-top-ten.zh-CN.md)
+4. [FRD-010 两个企业研究池与个股报告](research-pools/README.md)
 
 ### 直接查看前十名与反证风险 · Go directly to the top ten and counter-risks
 
@@ -66,6 +68,7 @@ The investor archive and the equity research database share top priority. The pu
 | ID | 中文文档 | English Title | 类型 · Type | 证据日期 · As Of |
 |---|---|---|---|---|
 | FRD-002 | [A股质量成长筛选：六只代表、111只严格初筛与口径差异](a-share-quality-growth-research/02-market-screen.zh-CN.md) | A-Share Quality-Growth Screening: Six Representatives, 111 Strict Matches, and Methodological Differences | 量化筛选 · Quantitative screen | 2026-12-17 |
+| FRD-010 | [两个企业研究池与个股报告](research-pools/README.md) | Company research pools and reports | 量化筛选 · Quantitative screen | 2026-12-28 |
 
 ### 研究优先级与反证风险 · Research Priorities and Counter-Risks
 
